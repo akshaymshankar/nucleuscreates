@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nucleus Creative Studio | White-Label Video Editing for Performance Marketing Agencies</title>
+    <meta name="description" content="Scale your coaching clients without hiring more video editors. 40-100+ scroll-stopping video ad variations delivered every month. 48-hour delivery. Zero freelancer headaches.">
+    <meta name="keywords" content="white-label video editing, performance marketing, coaching ads, ed-tech campaigns, video ad variations">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lenis for smooth scrolling -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body>
+    <!-- ===== LOADING SCREEN ===== -->
+    <div class="loading-screen" id="loading-screen">
+        <video src="logo.mp4" autoplay loop muted playsinline class="loading-logo"></video>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="cursor" id="custom-cursor">
+        <div class="cursor-dot" id="cursor-dot"></div>
+        <div class="cursor-rings" id="cursor-rings">
+            <div class="cursor-ring ring-1"></div>
+            <div class="cursor-ring ring-2"></div>
+            <div class="cursor-ring ring-3"></div>
+        </div>
+    </div>
+    <!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#" class="nav-logo" id="nav-logo">
+            <video src="logo.mp4" autoplay loop muted playsinline class="logo-video"></video>
+            <span class="logo-text">Nucleus</span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#proof">Why Us</a></li>
+            <li><a href="#comparison">Old vs New</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#apply" class="nav-cta">Apply Now</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</nav>
+<div class="progress-bar" id="progress-bar"></div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">
+                    <span class="hero-tag-dot"></span>
+                    FOR PERFORMANCE MARKETING AGENCIES
+                </span>
+                <h1 class="hero-headline" id="hero-headline">
+                    Scale your coaching clients
+                    <span class="hero-highlight">without hiring</span>
+                    more video editors.
+                </h1>
+                <p class="hero-sub" id="hero-sub">
+                    We are the white-label editing engine powering India's top coaching and ed-tech campaigns. Get <strong>40 to 100+</strong> proven, scroll-stopping video ad variations delivered every month. <strong>48-hour delivery.</strong> Zero freelancer headaches.
+                </p>
+                <div class="hero-actions">
+                    <a href="#apply" class="btn btn-primary" id="hero-cta">
+                        <span>Apply for a FREE Pilot Video</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <p class="hero-qualifier">Only for agencies testing 20+ creatives a month.</p>
+                </div>
+                <!-- Stats row -->
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="100">0</span><span class="hero-stat-plus">+</span>
+                        <span class="hero-stat-label">Videos / Month</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="48">0</span><span class="hero-stat-plus">H</span>
+                        <span class="hero-stat-label">Delivery Time</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-count="0">0</span><span class="hero-stat-plus">%</span>
+                        <span class="hero-stat-label">Freelancer Drama</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" id="hero-visual">
+                <div class="hero-video-wrapper">
+                    <div class="hero-video-frame">
+                        <div class="hero-video-bar">
+                            <div class="hero-video-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="hero-video-title">premiere_timeline.prproj</span>
+                        </div>
+                        <img src="timeline.png" class="hero-video" id="hero-video" alt="Timeline preview">
+                    </div>
+                    <!-- Floating badge -->
+                    <div class="hero-badge hero-badge-1">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Batch Delivered</span>
+                    </div>
+                    <div class="hero-badge hero-badge-2">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <span>48h Turnaround</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== PROOF / VOLUME SECTION ===== -->
+    <section class="proof" id="proof">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">DELIVERY & SPEED</span>
+                <h2 class="section-title" id="proof-title">Built for rapid <span class="text-accent">A/B testing.</span></h2>
+            </div>
+            <div class="proof-grid">
+                <!-- Card 1 -->
+                <div class="proof-card" id="proof-card-1">
+                    <div class="proof-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                            <line x1="12" y1="11" x2="12" y2="17"/><line x1="9" y1="14" x2="15" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3 class="proof-card-title">Unmatched Volume.</h3>
+                    <p class="proof-card-text">Whether you need 20, 50, or 100 variations a month, our team never misses a batch upload.</p>
+                    <div class="proof-card-line"></div>
+                </div>
+                <!-- Card 2 -->
+                <div class="proof-card" id="proof-card-2">
+                    <div class="proof-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="proof-card-badge">48H</div>
+                    <h3 class="proof-card-title">48-Hour Guarantee.</h3>
+                    <p class="proof-card-text">The Meta algorithm moves fast, so do we. Send a raw brief on Monday, run ads on Wednesday.</p>
+                    <div class="proof-card-line"></div>
+                </div>
+                <!-- Card 3 -->
+                <div class="proof-card" id="proof-card-3">
+                    <div class="proof-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                        </svg>
+                    </div>
+                    <h3 class="proof-card-title">We Understand Hooks.</h3>
+                    <p class="proof-card-text">We don't just "cut clips." We optimize for the first 3 seconds, pacing, and coaching psychology.</p>
+                    <div class="proof-card-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMPARISON SECTION ===== -->
+    <section class="comparison" id="comparison">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">WHY SWITCH</span>
+                <h2 class="section-title" id="comparison-title">Stop relying on <span class="text-accent">unreliable</span> editing options.</h2>
+            </div>
+            <div class="comparison-grid">
+                <!-- Left: Old Way -->
+                <div class="comparison-side comparison-old" id="comparison-old">
+                    <div class="comparison-header-bar comparison-header-old">
+                        <span class="comparison-label">❌ The Old Way</span>
+                    </div>
+                    <ul class="comparison-list">
+                        <li>
+                            <span class="comparison-icon comparison-icon-bad">✕</span>
+                            <div>
+                                <strong>Freelancers ghosting you:</strong>
+                                <p>They miss deadlines right when client CPAs are spiking.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-bad">✕</span>
+                            <div>
+                                <strong>Slow big studios:</strong>
+                                <p>Taking 14 days to deliver a single ad makes rapid testing impossible.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-bad">✕</span>
+                            <div>
+                                <strong>No performance knowledge:</strong>
+                                <p>They make "pretty videos" but don't understand hook rates or CTA pacing.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-bad">✕</span>
+                            <div>
+                                <strong>Unpredictable margins:</strong>
+                                <p>Per-project pricing makes your agency quotes complicated.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Right: New Way -->
+                <div class="comparison-side comparison-new" id="comparison-new">
+                    <div class="comparison-header-bar comparison-header-new">
+                        <span class="comparison-label">✅ Our White-Label Engine</span>
+                    </div>
+                    <ul class="comparison-list">
+                        <li>
+                            <span class="comparison-icon comparison-icon-good">✓</span>
+                            <div>
+                                <strong>Your dedicated back-office team:</strong>
+                                <p>We never miss a deadline. Period.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-good">✓</span>
+                            <div>
+                                <strong>Built for speed:</strong>
+                                <p>We deliver massive batches in 48 hours for immediate testing.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-good">✓</span>
+                            <div>
+                                <strong>Performance-native:</strong>
+                                <p>We edit strictly for conversion and audience retention.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="comparison-icon comparison-icon-good">✓</span>
+                            <div>
+                                <strong>Volume Pricing:</strong>
+                                <p>Flat, per-video costs that allow you to keep your agency margins massive.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING SECTION ===== -->
+    <section class="pricing" id="pricing">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">PRICING</span>
+                <h2 class="section-title" id="pricing-title">Wholesale pricing built for <span class="text-accent">agency margins.</span></h2>
+                <p class="section-subtitle">No rigid retainers. You only pay for the volume you need to test this month.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Card 1 -->
+                <div class="pricing-card" id="pricing-card-1">
+                    <div class="pricing-card-header">
+                        <span class="pricing-tier">Low Volume</span>
+                        <span class="pricing-for">1 to 20 Videos / Month</span>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">₹</span>
+                        <span class="pricing-number">5,000</span>
+                        <span class="pricing-per">/ video</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            48hr delivery
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Hook variations
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Dedicated Drive folder
+                        </li>
+                    </ul>
+                    <a href="#apply" class="btn btn-secondary pricing-btn">Get Started</a>
+                </div>
+                <!-- Card 2: Most Popular -->
+                <div class="pricing-card pricing-card-popular" id="pricing-card-2">
+                    <div class="pricing-popular-badge">Most Popular</div>
+                    <div class="pricing-card-header">
+                        <span class="pricing-tier">Agency Scale</span>
+                        <span class="pricing-for">21 to 50 Videos / Month</span>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">₹</span>
+                        <span class="pricing-number">4,200</span>
+                        <span class="pricing-per">/ video</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Everything in Low Volume
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            All platform formats (16:9, 9:16, 1:1)
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Priority support channel
+                        </li>
+                    </ul>
+                    <a href="#apply" class="btn btn-primary pricing-btn">Get Started</a>
+                </div>
+                <!-- Card 3 -->
+                <div class="pricing-card" id="pricing-card-3">
+                    <div class="pricing-card-header">
+                        <span class="pricing-tier">Enterprise White-Label</span>
+                        <span class="pricing-for">50+ Videos / Month</span>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">₹</span>
+                        <span class="pricing-number">3,000</span>
+                        <span class="pricing-per">/ video</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Everything in Agency Scale
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Wholly dedicated editing pod
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Custom SLA agreement
+                        </li>
+                    </ul>
+                    <a href="#apply" class="btn btn-secondary pricing-btn">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FORM / APPLICATION SECTION ===== -->
+    <section class="apply" id="apply">
+        <div class="section-container">
+            <div class="apply-wrapper">
+                <div class="apply-info">
+                    <span class="section-tag">GET STARTED</span>
+                    <h2 class="section-title apply-title" id="apply-title">Apply for a completely <span class="text-accent">FREE</span> Pilot Video.</h2>
+                    <p class="apply-text">We do not work with every agency. Please fill out the criteria below. If your volume needs align with our infrastructure, we will edit your first video on the house so you can experience our speed directly.</p>
+                    <div class="apply-trust">
+                        <div class="apply-trust-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span>White-label NDA protected</span>
+                        </div>
+                        <div class="apply-trust-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>Response within 24 hours</span>
+                        </div>
+                        <div class="apply-trust-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>No credit card required</span>
+                        </div>
+                    </div>
+                    <div class="apply-note">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <p>Due to strictly enforced white-label agreements with our partner agencies, we do not publicly display our clients' coaching ads. However, we are happy to walk you through our private dashboard case studies on a 15-minute call.</p>
+                    </div>
+                </div>
+                <div class="apply-form-wrapper">
+                    <form class="apply-form" id="apply-form" novalidate>
+                        <div class="form-group">
+                            <label for="form-name">Full Name *</label>
+                            <input type="text" id="form-name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Business Email *</label>
+                            <input type="email" id="form-email" name="email" placeholder="you@agency.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-phone">Phone / WhatsApp *</label>
+                            <input type="tel" id="form-phone" name="phone" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-agency">Agency Name / Website *</label>
+                            <input type="text" id="form-agency" name="agency" placeholder="Agency name or URL" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-clients">How many coaching/ed-tech clients does your agency currently manage?</label>
+                            <div class="select-wrapper">
+                                <select id="form-clients" name="clients" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="1-3">1 – 3 clients</option>
+                                    <option value="4-10">4 – 10 clients</option>
+                                    <option value="10+">10+ clients</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-videos">How many ad videos do you test per month across all clients?</label>
+                            <div class="select-wrapper">
+                                <select id="form-videos" name="videos" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="1-10">1 – 10 videos</option>
+                                    <option value="11-30">11 – 30 videos</option>
+                                    <option value="31-50">31 – 50 videos</option>
+                                    <option value="50+">50+ videos</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-budget">Average monthly creative budget per coaching client?</label>
+                            <div class="select-wrapper">
+                                <select id="form-budget" name="budget" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="under-10k">Under ₹10k</option>
+                                    <option value="20k-50k">₹20k – ₹50k</option>
+                                    <option value="50k+">₹50k+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit" id="form-submit">
+                            <span>Request My Pilot Video</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REJECTION MODAL ===== -->
+    <div class="modal-overlay" id="rejection-modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ff4444" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            </div>
+            <h3>Thank you for your interest!</h3>
+            <p>Our infrastructure is optimized for agencies with higher creative budgets to ensure the volume and speed we promise. We'd love to work with you once your budget grows — please don't hesitate to reach out then!</p>
+            <button class="btn btn-secondary" id="modal-close">Got it</button>
+        </div>
+    </div>
+
+    <!-- ===== SUCCESS MODAL ===== -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#25c149" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="16 10 11 16 8 13"/></svg>
+            </div>
+            <h3>Application Received!</h3>
+            <p>Thank you! Our team will review your details and reach out within 24 hours to schedule your free pilot video. Get ready to experience speed.</p>
+            <button class="btn btn-primary" id="success-close">Back to Site</button>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <video src="logo.mp4" autoplay loop muted playsinline class="logo-video"></video>
+                        <span class="logo-text">Nucleus</span>
+                    </a>
+                    <p class="footer-tagline">The white-label editing engine for performance marketing agencies.</p>
+                </div>
+                <div class="footer-contact">
+                    <span class="footer-contact-label">Get in touch</span>
+                    <a href="mailto:hellonucleus@unemplyd.com" class="footer-email">hellonucleus@unemplyd.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Nucleus Creative Studio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
